@@ -153,7 +153,46 @@
       "frames/desktop/0148.webp",
       "frames/desktop/0149.webp",
       "frames/desktop/0150.webp"
-    ]
+    ],
+    "atlas": {
+      "url": "frames/desktop-atlas.webp",
+      "columns": 6,
+      "rows": 5,
+      "frameWidth": 720,
+      "frameHeight": 466,
+      "keys": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50,
+        55,
+        60,
+        65,
+        70,
+        75,
+        80,
+        85,
+        90,
+        95,
+        100,
+        105,
+        110,
+        115,
+        120,
+        125,
+        130,
+        135,
+        140,
+        145
+      ]
+    }
   },
   "mobile": {
     "width": 800,
@@ -279,6 +318,45 @@
       "frames/mobile/0118.webp",
       "frames/mobile/0119.webp",
       "frames/mobile/0120.webp"
-    ]
+    ],
+    "atlas": {
+      "url": "frames/mobile-atlas.webp",
+      "columns": 6,
+      "rows": 5,
+      "frameWidth": 400,
+      "frameHeight": 258,
+      "keys": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        64,
+        68,
+        72,
+        76,
+        80,
+        84,
+        88,
+        92,
+        96,
+        100,
+        104,
+        108,
+        112,
+        116
+      ]
+    }
   }
 }
