@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ВЕРТЕЛ — Tilda hostile-CSS fixture</title>
+    <!-- Deliberately hostile global CSS, similar to a builder theme. -->
+    <style>
+      * {
+        box-sizing: content-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background: #ffffff;
+        color: #ff00aa;
+        font-family: 'Comic Sans MS', cursive;
+      }
+
+      a {
+        color: #ff0000 !important;
+        text-decoration: underline !important;
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        font-family: Impact, sans-serif !important;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+      }
+
+      button {
+        border-radius: 0 !important;
+        background: yellow !important;
+        color: #000 !important;
+      }
+
+      .tilda-shell {
+        width: 100%;
+      }
+
+      .tilda-scroll {
+        height: 100vh;
+        overflow-y: auto;
+        overflow-x: hidden;
+        background: #fff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="tilda-shell">
+      <div class="tilda-scroll">
+        <!-- T123 block content -->
+        <div id="shaverma-root"></div>
+      </div>
+    </div>
+    <script src="./shaverma.js"></script>
+  </body>
+</html>
