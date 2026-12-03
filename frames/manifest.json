@@ -192,6 +192,31 @@
         140,
         145
       ]
+    },
+    "microAtlas": {
+      "url": "frames/desktop-micro-atlas.webp",
+      "columns": 4,
+      "rows": 4,
+      "frameWidth": 480,
+      "frameHeight": 310,
+      "keys": [
+        0,
+        9,
+        19,
+        28,
+        38,
+        47,
+        56,
+        66,
+        75,
+        84,
+        94,
+        103,
+        113,
+        122,
+        131,
+        141
+      ]
     }
   },
   "mobile": {
@@ -356,6 +381,31 @@
         108,
         112,
         116
+      ]
+    },
+    "microAtlas": {
+      "url": "frames/mobile-micro-atlas.webp",
+      "columns": 4,
+      "rows": 4,
+      "frameWidth": 320,
+      "frameHeight": 206,
+      "keys": [
+        0,
+        8,
+        15,
+        23,
+        30,
+        38,
+        45,
+        53,
+        60,
+        68,
+        75,
+        83,
+        90,
+        98,
+        105,
+        113
       ]
     }
   }
